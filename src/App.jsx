@@ -48,7 +48,7 @@ const App = () => {
     <div className='bg-pink-300 text-white w-screen h-screen flex justify-center items-center overflow-hidden'>
       <div className='bg-white rounded-2xl px-15 py-10 text-black text-center p-5 flex justify-around flex-col md:flex-row md:gap-2 items-center h-[40rem] md:h-fit w-[19rem] sm:w-md md:w-4xl '>
         
-        <div className='w-[10rem] h-[12rem]  sm:w-[12rem] md:w-[18.5rem] sm:h-full ml-10 md:ml-0 md:mr-20 flex justify-center items-center'>
+        <div className='w-[10rem] h-[12rem]  sm:w-[12rem] md:w-[18.5rem] sm:h-full ml-7 md:ml-0 md:mr-20 flex justify-center items-center'>
           <img src={cute_cat} className='w-full h-full'/>
         </div>
 
@@ -80,7 +80,7 @@ const App = () => {
             ) : (
 
             <div className='flex justify-center items-center w-50 sm:w-80 md:w-96 relative md:top-5'>
-              <img src={donald_duck} className='rounded-2xl w-full h-full sm:mr-30 mr-22 mb-10 mt-15 sm:mt-10 md:mr-0 md:mt-0 ' />
+              <img src={donald_duck} className='rounded-2xl w-full h-full sm:mr-30 mr-26 mb-10 mt-15 sm:mt-10 md:mr-0 md:mt-0 ' />
             </div> 
             )
           }
